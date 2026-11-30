@@ -37,6 +37,19 @@ Status: Complete
 <img width="3024" height="4032" alt="Cable Gland 3D Printed Washers" src="https://github.com/user-attachments/assets/6d630b07-5bdd-41ac-9953-6304ea8e25fe" />
 <img width="4284" height="5712" alt="Cable Gland Setup" src="https://github.com/user-attachments/assets/85dcd532-0427-468d-acff-a9a147d14cb0" />
 
+
+Test 4 - Integration of removable Water bowl with Main Structure
+
+Objective: test the water bowl base integrity on the load cell and make sure it doesn't tip over when on the load cell while developing a way to have the water bowl removable to clean it out when necessary
+
+Procedure: Install magnets on both the load cell and bottom of water bowl to allow the bowl to be removable and test whether it will hold when filled with water.
+
+Results: When I filled the bowl up with water, the bowl tipped to one side due to uneven filling of water when water was pumped up.
+
+Solution: Have a bigger surface area between the water bowl and load cell to spread out the weight of the bowl and prevent it from tipping over on any side. As a quick solution, I used a breadboard as the surface between the load cell and water bowl and used the underside of the breadboard as a magnet to the water bowl. By doing this, I was able to fill up the water bowl succesfully while keeping it stable.
+
+Status: Complete
+
 Test 5 - Complete Test of First Prototype
 
 Objective: make sure the system integrates successfully together before finishing up first prototype
