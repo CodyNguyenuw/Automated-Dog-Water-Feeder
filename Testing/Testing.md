@@ -37,6 +37,21 @@ Status: Complete
 <img width="3024" height="4032" alt="Cable Gland 3D Printed Washers" src="https://github.com/user-attachments/assets/6d630b07-5bdd-41ac-9953-6304ea8e25fe" />
 <img width="4284" height="5712" alt="Cable Gland Setup" src="https://github.com/user-attachments/assets/85dcd532-0427-468d-acff-a9a147d14cb0" />
 
+Test 5 - Complete Test of First Prototype
+
+Objective: make sure the system integrates successfully together before finishing up first prototype
+
+Procedure: Check everything out with the electronics, water pump system, coding, and structural integrity of design. 
+
+Results: When I turned on the system, I was met with one flaw with the water system of the where when it shut off, the back drained back into the water reservoir due to gravity pushing it back down from the bowl because the bowl was placed higher than the pump.
+
+Solution: Install a one-way check valve to ensure water doesn't back drain into the water reservoir and to keep the water in the bowl.
+
+Status: In Progress
+
+<img width="1110" height="1110" alt="image" src="https://github.com/user-attachments/assets/7cfa8487-c6bd-49e3-8be1-589bb179b6bf" />
+
+
 
 
 
