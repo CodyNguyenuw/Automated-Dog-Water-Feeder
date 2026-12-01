@@ -13,6 +13,7 @@ Pump Control
 | Component | Quantity | Manufacturer/Model | Purpose |
 | XY-MOS MOSFET Module | 1 | XY-MOS (unidentified MOSFET) | Controls water pump |
 | 5V DC Water Pump | 1 | 	DaToo DT-D103 | Pumps water |
+| One-Way Check Valve | 1 | Generic | Used to prevent backflow of water between the water bowl & water resevoir |
 
 Power
 | Component | Quantity | Manufacturer/Model | Purpose |
