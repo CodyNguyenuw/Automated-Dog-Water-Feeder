@@ -62,14 +62,9 @@ Design considerations include:
 
 -Isolating electronics from potential water leaks
 
+-Providing access to interal electronics for maintenance.
 
-- Separating the water bowl from the main enclosure.
-  
-- Isolating electronics from potential water leaks.
-  
-- Providing access to internal electronics for maintenance.
-  
-- Incorporating cable glands for wire and tubing management.
+Incorporating cable glands for wire and tubing management.
 
 The enclosure was manufactured using 3D printing.
 All of the SolidWorks files can be found in Mechanical/CAD Files (SOLIDWORKS) directory.
