@@ -15,9 +15,9 @@ This project combines embedded systems, sensor integration, basic circuit design
 
 -Automate water dispensing using a 5V DC water pump.
 
-Design and 3D print a custom enclosure to house the electronics and water reservoir.
+-Design and 3D print a custom enclosure to house the electronics and water reservoir.
 
-Develop a compact mechanical design that integrates the electrical and plumbing components.
+-Develop a compact mechanical design that integrates the electrical and plumbing components.
 
 
 # Software
@@ -64,7 +64,7 @@ Design considerations include:
 
 -Providing access to interal electronics for maintenance.
 
-Incorporating cable glands for wire and tubing management.
+-Incorporating cable glands for wire and tubing management.
 
 The enclosure was manufactured using 3D printing.
 All of the SolidWorks files can be found in Mechanical/CAD Files (SOLIDWORKS) directory.
