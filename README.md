@@ -58,8 +58,11 @@ the water reservoir, electronic components, and water dispensing system.
 
 Design considerations include:
 - Separating the water bowl from the main enclosure.
+  
 - Isolating electronics from potential water leaks.
+  
 - Providing access to internal electronics for maintenance.
+  
 - Incorporating cable glands for wire and tubing management.
 
 The enclosure was manufactured using 3D printing.
@@ -68,8 +71,11 @@ All of the SolidWorks files can be found in Mechanical/CAD Files (SOLIDWORKS) di
 # Future Improvements
 
 -Updated 3D printed housing to fix problems encountered from first design
+
 -Design a custom PCB that would combine the ESP32, HX711, and MOSFET onto one PCB
+
 -Detect low water level in water reservoir for water monitoring
+
 -Develop code to monitor dog's water activity throughout day
 
 
