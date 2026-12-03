@@ -26,8 +26,6 @@ Develop a compact mechanical design that integrates the electrical and plumbing 
 
 -C/C++ – Embedded programming.
 
--GitHub – Version control and project documentation.
-
 
 # Main Functions
 
@@ -41,6 +39,16 @@ Develop a compact mechanical design that integrates the electrical and plumbing 
 
 -Control the water pump through a MOSFET driver.
 
+-Detect when water reservoir gets low
+
 -Custom build
 
 -Establish Wi-Fi connectivity for remote monitoring.
+
+# Hardware Components
+The project utilizes an ESP32 microcontroller, load cell,
+HX711 amplifier, and 5V DC water pump.
+
+A complete list of hardware components, specifications,
+and their functions can be found in the Hardware/Components
+directory.
