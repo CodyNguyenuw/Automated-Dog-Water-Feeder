@@ -57,6 +57,12 @@ The enclosure was modeled in SolidWorks and designed to house
 the water reservoir, electronic components, and water dispensing system.
 
 Design considerations include:
+
+-Separating the water bowl from the main enclosure.
+
+-Isolating electronics from potential water leaks
+
+
 - Separating the water bowl from the main enclosure.
   
 - Isolating electronics from potential water leaks.
