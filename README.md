@@ -39,8 +39,6 @@ Develop a compact mechanical design that integrates the electrical and plumbing 
 
 -Control the water pump through a MOSFET driver.
 
--Detect when water reservoir gets low
-
 -Custom build
 
 -Establish Wi-Fi connectivity for remote monitoring.
@@ -52,3 +50,27 @@ HX711 amplifier, and 5V DC water pump.
 A complete list of hardware components, specifications,
 and their functions can be found in the Hardware/Components
 directory.
+
+# Mechanical Design
+
+The enclosure was modeled in SolidWorks and designed to house
+the water reservoir, electronic components, and water dispensing system.
+
+Design considerations include:
+- Separating the water bowl from the main enclosure.
+- Isolating electronics from potential water leaks.
+- Providing access to internal electronics for maintenance.
+- Incorporating cable glands for wire and tubing management.
+
+The enclosure was manufactured using 3D printing.
+All of the SolidWorks files can be found in Mechanical/CAD Files (SOLIDWORKS) directory.
+
+# Future Improvements
+
+-Updated 3D printed housing to fix problems encountered from first design
+-Design a custom PCB that would combine the ESP32, HX711, and MOSFET onto one PCB
+-Detect low water level in water reservoir for water monitoring
+-Develop code to monitor dog's water activity throughout day
+
+
+
